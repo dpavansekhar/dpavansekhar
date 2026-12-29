@@ -1,126 +1,101 @@
-<h1 align="center">Hi 👋, I'm Dogga Pavan Sekhar</h1>
-<h3 align="center">AI & ML Engineer | Deep Learning Researcher | Data Engineering Enthusiast</h3>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=220&section=header&text=Dogga%20Pavan%20Sekhar&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Building%20intelligent%20systems%20that%20matter&descAlignY=58&descSize=16" alt="Dogga Pavan Sekhar — AI Engineer" />
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=dpavansekhar&label=Profile%20views&color=0e75b6&style=flat" alt="dpavansekhar" />
-</p>
+  <a href="https://portfolio-dogga-pavan-sekhar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-dogga-pavan-sekhar.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-View%20PDF-6366F1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+  <a href="https://linkedin.com/in/dogga-pavan-sekhar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:doggapavansekhar@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
----
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=dpavansekhar&label=PROFILE%20VIEWS&color=312E81&style=flat" alt="Profile views" />
+</div>
 
-### 🚀 About Me  
-I am a passionate **AI & Machine Learning Engineer** specializing in **deep learning, medical imaging, NLP, automation**, and **data engineering pipelines**.  
-I love building intelligent systems that solve real-world problems, especially in **healthcare AI**.
+<br />
 
-- 🔭 Currently working as **Machine Learning Engineer at Arinova Studio**
-- 🧠 Learning & improving in **DSA, Applied ML, Large-scale Data Engineering**
-- 🌱 Researching in **Medical Imaging, NLP-driven Assistants & AI Automation**
-- 👨‍💻 Portfolio: **https://portfolio-dogga-pavan-sekhar.vercel.app**
-- 📫 Reach me at **doggapavansekhar@gmail.com**
-- 📄 My Resume:
-  https://drive.google.com/file/d/10VfZ2_Iik-2IOXcbE8sv1Kq2pUoj836p/view?usp=sharing
+## 👋 A little about me
 
----
+I’m an **AI Engineer** focused on turning complex data and workflows into useful, real-world intelligent systems. My experience spans **machine learning, deep learning, NLP, computer vision, medical imaging, and data engineering**.
 
-## 🔥 Experience  
+- 🎓 B.Tech in Computer Science & Engineering (AI & ML), **Manav Rachna University**
+- 🧠 Especially interested in applied AI, generative AI, and healthcare solutions
+- 🏆 First Prize for my research presentation at the **Ganpat University Summer Research Program**
+- 📍 India
 
-### **Machine Learning Engineer – Arinova Studio (Remote)**  
-*Nov 2025 – Present*  
-- Building intelligent chatbots with advanced NLP.  
-- Developing **web-scraping pipelines** integrated with neural networks for automation.
-
-### **Deep Learning Engineer – Centre of Health and Innovations (Offline)**  
-*Sept 2025 – Present*  
-- Designed optimized **respiratory image analysis pipelines**.  
-- Large-scale preprocessing, model training & PostgreSQL structured data storage.
-
-### **GUNI Summer Research Intern – Ganpat University (Online)**  
-*May 2025 – July 2025*  
-- Focused on **AI-driven medical imaging**.  
-- Built dataset integration & performance evaluation workflows.
-
-### **Project Associate Intern – CHI**  
-*Feb 2025 – Apr 2025*  
-- ML pipelines for **sepsis & osteoporosis prediction**.  
-- Implemented data transformations for model training/validation.
-
-### **Machine Learning Intern – CHI**  
-*June 2024 – July 2024*  
-- Developed a **cough sound classification pipeline** using MFCCs.  
-- Integrated real-time inference with Django.
-
----
-
-## 🧩 Projects
-
-### 🔹 **Food Freshness Detection using ML**
-CNN-based system with **AlexNet, VGG16, ResNet50**  
-✔ Achieved **84% accuracy**  
-
-### 🔹 **Osteoporosis Detection using ML**  
-Custom CNN + Ensemble models  
-✔ Achieved **89% accuracy**
-
-### 🔹 **Voice Enabled Assistance for Rural India**  
-Built a **semantic FAQ voice assistant** using Word2Vec/GloVe.
-
-### 🔹 **AZ Helper – Chrome Extension**  
-An AI chatbot extension for managing coding queries, snippet storage & search.
-
----
-
-## 🏆 Achievements & Certifications  
-- Certificate of Appreciation – **120 Days of Coding**, Manav Rachna University  
-- **1st Prize – Final Presentations**, GUNI SSRP  
-- Newsletter Editor – Designed **10+ newsletters & magazines**  
-- IBM – Data Analysis with Python  
-- Infosys – Python Fundamentals  
-- IBM – Neural Networks & Deep Learning  
-
----
-
-## 🔧 Languages and Tools  
-<p align="left"> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dpavansekhar&show_icons=true&locale=en&layout=compact" alt="dpavansekhar" />
-</p>
+## 🧰 What I work with
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=dpavansekhar&show_icons=true&locale=en" alt="dpavansekhar" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dpavansekhar" alt="dpavansekhar" />
-</p>
+**Also:** NLP · Computer Vision · Generative AI / LLMs · REST APIs · ETL · Web Scraping · Power BI · Linux · Jupyter
 
----
+## 🚀 Selected projects
 
-## 🌐 Connect With Me  
-<p align="left">
-<a href="https://linkedin.com/in/dogga-pavan-sekhar" target="blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40"/>
-</a>
-<a href="https://kaggle.com/pavansekhar4848" target="blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" width="40"/>
-</a>
-<a href="https://www.facebook.com/pavan.sekhar.545" target="blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" width="40"/>
-</a>
-<a href="https://instagram.com/pavansekhar4848" target="blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40"/>
-</a>
-</p>
+| Project | What it does |
+|:--|:--|
+| ✈️ **[AI-Powered Travel Planner](https://github.com/dpavansekhar/AI-Powered-Travel-Planner)** | Creates personalized travel itineraries with Google Gemini AI. [Try the live demo →](https://ai-powered-travel-planner-4ovwedhmtnnguoczingkhz.streamlit.app/) |
+| 🦴 **[Osteoporosis Detection](https://github.com/dpavansekhar/Osteoporosis-Detection-using-Machine-Learning)** | Classifies bone X-rays with custom CNN and ensemble models. |
+| 📸 **[Face Recognition Attendance](https://github.com/dpavansekhar/Real-Time-Face-Recognition-Attendance-System)** | Recognizes faces from a webcam and records attendance with timestamps. |
+| 🍎 **Food Freshness Detection** | Compares AlexNet, VGG16, and ResNet50 for image-based freshness classification. |
+| 🎙️ **Voice Assistant for Rural India** | Uses Word2Vec and GloVe for semantic FAQ retrieval. |
+| 🧩 **AZ Helper Chrome Extension** | AI coding helper with chat history and searchable code snippets. |
+
+<p align="center"><a href="https://portfolio-dogga-pavan-sekhar.vercel.app"><b>Explore all projects on my portfolio →</b></a></p>
+
+## 💼 Experience
+
+<details>
+  <summary><b>View experience</b></summary>
+  <br />
+
+  - **Associate Solutions Engineer · Indus Valley Partners** — Dec 2025 – Jul 2026  
+    Supported fintech products and enterprise clients across portfolio management and analytics, including technical troubleshooting, deployment, and integration.
+
+  - **Machine Learning Engineer · Arinova Studio** — Nov 2025 – Dec 2025  
+    Built NLP-powered chatbots and automated web-scraping and data-processing pipelines.
+
+  - **Deep Learning Engineer · Centre of Health and Innovations** — Sep 2025 – Nov 2025  
+    Developed data pipelines and preprocessing workflows for respiratory image analysis, model training, and PostgreSQL storage.
+
+  - **Summer Research Intern · Ganpat University** — May 2025 – Jul 2025  
+    Worked on AI-driven medical imaging and dataset preparation; received first prize for the final research presentation.
+
+  - **Project Associate Intern · Centre of Health and Innovations** — Feb 2025 – Apr 2025  
+    Developed machine-learning workflows for sepsis and osteoporosis prediction.
+</details>
+
+## 🎓 Education & highlights
+
+- **B.Tech, Computer Science & Engineering (AI & ML)** · Manav Rachna University · 2022–2026 · **CGPA 9.07**
+- 🥇 **1st Prize** — Ganpat University Summer Research Program final presentations
+- 💻 **Certificate of Appreciation** — 120 Days of Coding
+- 📰 Designed **10+ newsletters and magazines** as a university newsletter editor
+
+## 📜 Certifications
+
+`IBM` Data Analysis with Python · `IBM` Neural Networks and Deep Learning · `Infosys` Python Fundamentals
+
+## 📈 GitHub at a glance
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dpavansekhar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=dpavansekhar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/dpavansekhar">GitHub</a> ·
+  <a href="https://linkedin.com/in/dogga-pavan-sekhar">LinkedIn</a> ·
+  <a href="mailto:doggapavansekhar@gmail.com">Let’s build something useful</a>
+</div>
