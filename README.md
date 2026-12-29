@@ -88,8 +88,12 @@ I’m an **AI Engineer** focused on turning complex data and workflows into usef
 ## 📈 GitHub at a glance
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dpavansekhar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=dpavansekhar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <a href="https://github.com/dpavansekhar">
+    <img src="https://img.shields.io/github/followers/dpavansekhar?style=for-the-badge&logo=github&label=Followers&color=181717" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/dpavansekhar/Osteoporosis-Detection-using-Machine-Learning">
+    <img src="https://img.shields.io/github/stars/dpavansekhar/Osteoporosis-Detection-using-Machine-Learning?style=for-the-badge&logo=github&label=Osteoporosis%20project%20stars&color=181717" alt="Osteoporosis project stars" />
+  </a>
 </div>
 
 <br />
