@@ -1,8 +1,8 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0EA5E9&height=220&section=header&text=Dogga%20Pavan%20Sekhar&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20%7C%20Building%20intelligent%20systems%20that%20matter&descAlignY=58&descSize=16" alt="Dogga Pavan Sekhar — AI Engineer" />
 
-  <a href="https://portfolio-dogga-pavan-sekhar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://portfolio-dogga-pavan-sekhar.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-View%20PDF-6366F1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+  <a href="https://dogga-pavan-sekhar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://dogga-pavan-sekhar.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-View%20PDF-6366F1?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
   <a href="https://linkedin.com/in/dogga-pavan-sekhar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:doggapavansekhar@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -50,7 +50,7 @@ I’m an **AI Engineer** focused on turning complex data and workflows into usef
 | 🎙️ **Voice Assistant for Rural India** | Uses Word2Vec and GloVe for semantic FAQ retrieval. |
 | 🧩 **AZ Helper Chrome Extension** | AI coding helper with chat history and searchable code snippets. |
 
-<p align="center"><a href="https://portfolio-dogga-pavan-sekhar.vercel.app"><b>Explore all projects on my portfolio →</b></a></p>
+<p align="center"><a href="https://dogga-pavan-sekhar.vercel.app"><b>Explore all projects on my portfolio →</b></a></p>
 
 ## 💼 Experience
 
